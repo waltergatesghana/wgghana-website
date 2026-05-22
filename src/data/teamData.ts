@@ -33,7 +33,7 @@ export const teamSections: TeamSection[] = [
     members: [
       {
         name: "MR. KAKRA KWABI ADISI",
-        role: "CHIEF OPERATIONS OFFICER",
+        role: "Head of Business Development",
         image: "/Kakra.png",
         description: "Strategic operations expert with proven track record in streamlining processes and optimizing business efficiency across multiple sectors.",
         linkedin: "https://www.linkedin.com/in/kakra-adisi-88901737/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BvjlrCNQDQPWqnFvvsJDv1A%3D%3D",
@@ -42,7 +42,7 @@ export const teamSections: TeamSection[] = [
       },
       {
         name: "MR. RAYMOND HARRY OKITY",
-        role: "HEAD OF FINANCE AND ADMINISTRATION",
+        role: "Head of Human Resources & Administration",
         image: "/Okity.png",
         description: "Seasoned finance professional with expertise in financial planning, risk management, and administrative excellence.",
         linkedin: "https://www.linkedin.com/in/raymond-okity-a55367108/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B0JcwhN%2FiQfO4TOz8rHCnWQ%3D%3D",

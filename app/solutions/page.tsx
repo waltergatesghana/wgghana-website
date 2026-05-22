@@ -33,7 +33,7 @@ const SolutionCard = ({ solution, isActive, onClick }: SolutionCardProps) => {
         <img
           src={solution.image}
           alt={solution.name}
-          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+          className={`w-full h-full transition-transform duration-500 ${solution.name === 'ISEP' ? 'object-contain bg-white p-6' : 'object-cover group-hover:scale-105'}`}
         />
         
         {/* Black to transparent overlay on hover */}

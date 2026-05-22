@@ -136,17 +136,7 @@ const BlogPage = () => {
                     {featuredPost.excerpt}
                   </p>
                   <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-3">
-                      <img
-                        src={featuredPost.author.avatar}
-                        alt={featuredPost.author.name}
-                        className="w-12 h-12 rounded-full object-cover"
-                      />
-                      <div>
-                        <p className="font-semibold text-gray-900">{featuredPost.author.name}</p>
-                        <p className="text-sm text-gray-500">{featuredPost.readTime}</p>
-                      </div>
-                    </div>
+                    <div className="text-sm text-gray-500">{featuredPost.readTime}</div>
                     <ArrowRight className="w-6 h-6 text-yellow-600" />
                   </div>
                 </div>
@@ -212,19 +202,7 @@ const BlogPage = () => {
                     {post.excerpt}
                   </p>
 
-                  <div className="flex items-center justify-between pt-4 border-t border-gray-100">
-                    <div className="flex items-center gap-3">
-                      <img
-                        src={post.author.avatar}
-                        alt={post.author.name}
-                        className="w-10 h-10 rounded-full object-cover"
-                      />
-                      <div>
-                        <p className="text-sm font-semibold text-gray-900">{post.author.name}</p>
-                        <p className="text-xs text-gray-500">{post.author.role}</p>
-                      </div>
-                    </div>
-
+                  <div className="pt-4 border-t border-gray-100 flex justify-end">
                     <button
                       className="text-red-700 hover:text-red-800 font-semibold flex items-center gap-1 group"
                     >
