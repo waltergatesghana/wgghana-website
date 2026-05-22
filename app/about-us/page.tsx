@@ -1,6 +1,6 @@
 "use client";
 import React from "react";
-import { Users, Quote, Linkedin, Twitter, Mail } from "lucide-react";
+import { Users, Quote, Linkedin } from "lucide-react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { teamSections, TeamMember } from "@/src/data/teamData";
@@ -78,24 +78,6 @@ const TeamCard = ({
                 aria-label="LinkedIn"
               >
                 <Linkedin className="w-5 h-5 text-white" />
-              </button>
-            )}
-            {member.twitter && (
-              <button
-                onClick={(e) => handleSocialClick(e, member.twitter!)}
-                className="w-10 h-10 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center hover:bg-sky-500 hover:scale-110 transition-all duration-300 z-10"
-                aria-label="Twitter"
-              >
-                <Twitter className="w-5 h-5 text-white" />
-              </button>
-            )}
-            {member.email && (
-              <button
-                onClick={(e) => handleSocialClick(e, `mailto:${member.email}`)}
-                className="w-10 h-10 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center hover:bg-orange-500 hover:scale-110 transition-all duration-300 z-10"
-                aria-label="Email"
-              >
-                <Mail className="w-5 h-5 text-white" />
               </button>
             )}
           </div>
@@ -190,24 +172,6 @@ const CEOCard = ({
                 aria-label="LinkedIn"
               >
                 <Linkedin className="w-5 h-5 text-white" />
-              </button>
-            )}
-            {member.twitter && (
-              <button
-                onClick={(e) => handleSocialClick(e, member.twitter!)}
-                className="w-10 h-10 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center hover:bg-sky-500 hover:scale-110 transition-all duration-300 z-10"
-                aria-label="Twitter"
-              >
-                <Twitter className="w-5 h-5 text-white" />
-              </button>
-            )}
-            {member.email && (
-              <button
-                onClick={(e) => handleSocialClick(e, `mailto:${member.email}`)}
-                className="w-10 h-10 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center hover:bg-orange-500 hover:scale-110 transition-all duration-300 z-10"
-                aria-label="Email"
-              >
-                <Mail className="w-5 h-5 text-white" />
               </button>
             )}
           </div>

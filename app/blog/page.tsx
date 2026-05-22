@@ -9,11 +9,15 @@ const BlogPage = () => {
   const [isFilterOpen, setIsFilterOpen] = useState(false);
   const filterRef = useRef<HTMLDivElement>(null);
 
+  const sortedBlogPosts = [...blogPosts].sort((leftPost, rightPost) => {
+    return new Date(rightPost.publishedAt).getTime() - new Date(leftPost.publishedAt).getTime();
+  });
+
   // Get unique categories
-  const categories = ['All', ...Array.from(new Set(blogPosts.map(post => post.category)))];
+  const categories = ['All', ...Array.from(new Set(sortedBlogPosts.map(post => post.category)))];
 
   // Filter posts
-  const filteredPosts = blogPosts.filter(post => {
+  const filteredPosts = sortedBlogPosts.filter(post => {
     const matchesSearch = post.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
                          post.excerpt.toLowerCase().includes(searchTerm.toLowerCase()) ||
                          post.tags.some(tag => tag.toLowerCase().includes(searchTerm.toLowerCase()));
@@ -23,7 +27,7 @@ const BlogPage = () => {
   });
 
   // Get featured post
-  const featuredPost = blogPosts.find(post => post.featured);
+  const featuredPost = sortedBlogPosts.find(post => post.featured);
 
   const handleReadMore = (id: string) => {
     window.location.href = `/blog/${id}`;
@@ -182,7 +186,7 @@ const BlogPage = () => {
                     alt={post.title}
                     className="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                  <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent"></div>
                   
                   <div className="absolute bottom-4 left-4">
                     <span className="bg-blue-200 text-blue-900 px-3 py-1 rounded-full text-sm font-semibold">
@@ -191,7 +195,7 @@ const BlogPage = () => {
                   </div>
                 </div>
 
-                <div className="p-6 flex flex-col flex-grow">
+                <div className="p-6 flex flex-col grow">
                   <div className="flex items-center gap-4 text-sm text-gray-500 mb-3">
                     <div className="flex items-center gap-1">
                       <Calendar className="w-4 h-4" />
@@ -204,7 +208,7 @@ const BlogPage = () => {
                     {post.title}
                   </h3>
 
-                  <p className="text-gray-600 mb-4 line-clamp-3 flex-grow">
+                  <p className="text-gray-600 mb-4 line-clamp-3 grow">
                     {post.excerpt}
                   </p>
 

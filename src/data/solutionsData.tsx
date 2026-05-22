@@ -96,36 +96,63 @@ export const solutionsSections = [
           "Seamless browsing and comparison"
         ]
       },
-      // {
-      //   id: 4,
-      //   name: "MyEasyDonate",
-      //   description: "Trusted digital crowdfunding and donation platform enabling secure, transparent, and efficient fundraising.",
-      //   category: "Crowdfunding",
-      //   longDescription: "MyEasyDonate is a trusted digital crowdfunding and donation platform designed and developed locally, enabling individuals, communities, and organizations to raise funds securely, transparently, and efficiently. Whether for a church project, school anniversary, medical assistance, business start-up, or social cause, MyEasyDonate simplifies giving and receiving funds both locally and globally through a user-friendly interface and multiple payment integrations. The platform empowers users to create personalized donation campaigns, share them with their networks, and track every contribution in real time. MyEasyDonate stands as a bridge between need and generosity, turning hope into action, one cedi at a time.",
-      //   link: "https://www.myeasydonate.com",
-      //   tryLink: "https://www.myeasydonate.com",
-      //   image: "/myeasydonate.png",
-      //   features: [
-      //     "Local, Global & Limitless Donations",
-      //     "Full Transparency & Total Control",
-      //     "Secure Payment Integrations (Mobile Money, Cards, Bank Transfers)",
-      //     "Donor Communication Tools (SMS & Email)",
-      //     "Detailed Reporting & Analytics",
-      //     "Cloud-based Hosting with Redundancy",
-      //     "KYC Verification & Anti-fraud Algorithms"
-      //   ],
-      //   benefits: [
-      //     "Transparent fund tracking and accountability",
-      //     "Secure payment integrations",
-      //     "Global reach for fundraising",
-      //     "Real-time donation notifications",
-      //     "Community trust and engagement",
-      //     "Compliance with Ghana's Data Protection Act"
-      //   ]
-      // },
+      {
+        id: 4,
+        name: "WG COMMODITIES",
+        description: "A hire-purchase platform that gives informal sector businesses access to home appliances and consumer goods on credit.",
+        category: "Hire Purchase",
+        longDescription: "WG Commodities leverages technology to provide consumer credit to self-employed businesses in the informal sector, beginning in the Greater Accra region of Ghana. The project is designed to meet the high demand for home appliances among petty traders and self-employed individuals by giving them the opportunity to purchase essential items on credit. Customers receive the product immediately and then repay daily or weekly over a chosen period, helping them support both business operations and quality of life.\n\nOur market survey and operational analysis show that software-driven registration, Know Your Customer (KYC) checks, and field sales coordination are essential to managing consumer credit efficiently. WG Commodities is built to formalize and streamline this process through a mobile app and USSD short code, enabling order management, cashless payment collection, and supplier collaboration.\n\nThe market is split into formal sector consumer credit, where salaries are deducted directly through employer agreements, and informal sector consumer credit, where businesses often wait until full repayment before receiving products. WG Commodities addresses this gap by serving the informal sector with a more practical, structured, and accessible credit model.",
+        link: "#",
+        tryLink: "#",
+        image: "/wg-commodities.jpg",
+        features: [
+          "Mobile App and USSD Access",
+          "Customer Registration and KYC Checks",
+          "Order Management for Appliances and Goods",
+          "Cashless Payment Collection",
+          "Supplier Collaboration and Delivery Coordination",
+          "Daily and Weekly Repayment Options",
+          "Field Sales Agent Support"
+        ],
+        benefits: [
+          "Gives customers immediate access to needed products",
+          "Supports business growth for petty traders and self-employed buyers",
+          "Reduces the burden of large upfront payments",
+          "Formalizes consumer credit in the informal sector",
+          "Improves payment security through cashless collections",
+          "Creates a scalable credit process for Greater Accra and beyond"
+        ]
+      },
       {
         id: 5,
-        name: "ISDBMS",
+        name: "MY EASYDONATE",
+        description: "Donation collection platform for individuals and organizations to raise funds securely.",
+        category: "Crowdfunding",
+        longDescription: "My EasyDonate is a donation collection platform designed to help individuals, communities, and organizations raise funds for personal causes, projects, and charitable initiatives. It simplifies giving and receiving funds through a user-friendly experience, enabling transparent fundraising, contribution tracking, and easy campaign sharing. The platform is built to support secure fundraising at both local and broader community levels.",
+        link: "#",
+        tryLink: "#",
+        image: "/myeasydonate.png",
+        features: [
+          "Donation Campaign Creation",
+          "Secure Fund Collection",
+          "Contribution Tracking",
+          "Campaign Sharing Tools",
+          "Transparent Donation Records",
+          "Support for Individuals and Organizations",
+          "Simple User Experience"
+        ],
+        benefits: [
+          "Makes fundraising easier",
+          "Supports personal and organizational causes",
+          "Improves transparency in collections",
+          "Helps track contributions in real time",
+          "Encourages wider donor participation",
+          "Reduces fundraising complexity"
+        ]
+      },
+      {
+        id: 6,
+        name: "ISEP",
         description: "Innovative system for registration and management of informal sector associations with integrated cooperative services.",
         category: "Enterprise Management",
         longDescription: "The Informal Sector Database Management System (ISDBMS) is an innovative software solution designed to streamline the registration and management of members within informal sector associations. This system not only provides a unified database but also integrates cooperative services that ensure members can access welfare benefits such as pensions, insurance, loans, and business support services. Each registered member receives an RFID smart ID card linked to their cooperative account, enabling seamless contributions, transactions, and access to financial inclusion opportunities.",
@@ -151,7 +178,7 @@ export const solutionsSections = [
         ]
       },
       {
-        id: 6,
+        id: 7,
         name: "TailorLink",
         description: "Comprehensive management solution for tailors and fashion designers to streamline operations and boost productivity.",
         category: "Business Management",

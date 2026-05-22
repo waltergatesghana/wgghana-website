@@ -4,6 +4,7 @@ export interface BlogPost {
   excerpt: string;
   content: string;
   image: string;
+  galleryImages?: string[];
   author: {
     name: string;
     avatar: string;
@@ -145,6 +146,31 @@ export const blogPosts: BlogPost[] = [
     tags: ["Database", "Technology", "Cooperatives", "Data Management", "Business Systems"],
     publishedAt: "2023-03-20",
     readTime: "5 min read"
+  },
+  {
+    id: "7",
+    title: "WG Commodities Successfully Delivers First Batch to Novotel No. 2 Market",
+    excerpt: "WG Commodities launches at Novotel No. 2 Market with its first batch delivery and zero-upfront consumer credit model.",
+    content: `
+      <p><strong>WG Commodities Successfully Launched</strong> and dispatched its first batch of products to Novotel No. 2 Market in Accra. WG Commodities, a Waltergates Ghana Limited initiative in partnership with Tech & Sync, is proud to announce the successful launch and first delivery of products to customers in the market.</p>
+      <p>Under the leadership of the Head of Business, Operations, and the project team, a total of eight (8) items were successfully delivered to customers. These included four (4) Samsung Galaxy A17 smartphones, one (1) Samsung Galaxy A37 smartphone, one (1) Itel 32-inch Smart Frameless TV, one (1) NASCO 118L Top Mount Refrigerator, and one (1) NASCO 158L Top Mount Refrigerator.</p>
+      <p>This milestone marks a significant step in WG Commodities' mission to make essential electronics and home appliances more accessible to everyday customers. A key highlight of the initiative is the zero-upfront payment model, which allows customers to receive products without any initial deposit.</p>
+      <p>Customers expressed high levels of satisfaction and appreciation, reinforcing the demand for flexible and inclusive purchasing solutions within the market. WG Commodities remains committed to expanding its reach, empowering more communities, and delivering value through innovative, customer-friendly solutions.</p>
+      <h3>Looking Ahead</h3>
+      <p>WG Commodities will continue building on this launch by reaching more communities, supporting customers with accessible credit, and strengthening its operational delivery through technology-enabled services.</p>
+    `,
+    image: "/blog11.jpg",
+    galleryImages: ["/blog11.jpg", "/blog12.jpg", "/blog13.jpg"],
+    author: {
+      name: "Admin",
+      avatar: "/blog_admin.jpg",
+      role: "Blog Author"
+    },
+    category: "Company Updates",
+    tags: ["WG Commodities", "Launch", "Novotel No. 2 Market", "Consumer Credit", "Waltergates"],
+    publishedAt: "2026-05-22",
+    readTime: "4 min read",
+    featured: true
   },
   // {
   //   id: "7",

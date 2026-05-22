@@ -47,7 +47,7 @@ const ContactSection = () => {
     {
       icon: Mail,
       title: 'Email',
-      content: 'info@wgghana.com\nwaltergatesghanalimited@gmail.com',
+      content: 'info@wgghana.com',
       color: 'blue',
       delay: 0.3
     },

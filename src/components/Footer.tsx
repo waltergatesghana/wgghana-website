@@ -1,5 +1,5 @@
 import React from 'react';
-import { Facebook, Twitter, Linkedin, Instagram, Phone, Mail, MapPin } from 'lucide-react';
+import { Facebook, X, Linkedin, Instagram, Phone, Mail, MapPin } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -47,8 +47,8 @@ export default function Footer() {
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="w-4 h-4 text-blue-400" />
-                <a href="mailto:waltergatesghanalimited@gmail.com" className="text-sm hover:text-blue-400 transition-colors">
-                  waltergatesghanalimited@gmail.com
+                <a href="mailto: info@wgghana.com" className="text-sm hover:text-blue-400 transition-colors">
+                  info@wgghana.com
                 </a>
               </div>
             </div>
@@ -59,7 +59,7 @@ export default function Footer() {
                 <Facebook className="w-5 h-5" />
               </a>
               <a href="#" className="hover:text-blue-400 transition-colors">
-                <Twitter className="w-5 h-5" />
+                <X className="w-5 h-5" />
               </a>
               <a href="#" className="hover:text-blue-400 transition-colors">
                 <Linkedin className="w-5 h-5" />

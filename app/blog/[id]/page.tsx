@@ -1,15 +1,20 @@
 "use client";
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Calendar, Clock, Tag, Share2, ArrowLeft, ArrowRight, Facebook, Twitter, Linkedin, Copy } from 'lucide-react';
 import { blogPosts } from '../../../src/data/blogData';
+import { useParams } from 'next/navigation';
 
 const BlogDetailPage = () => {
-  // In a real app, you'd get the ID from the URL params
-  // For now, defaulting to first post
-  const [currentPostId] = useState("1");
+  const params = useParams();
+  const [currentPostId] = useState((params.id as string) || "1");
   const [showShareMenu, setShowShareMenu] = useState(false);
+  const [activeGalleryIndex, setActiveGalleryIndex] = useState(0);
   
   const currentPost = blogPosts.find(post => post.id === currentPostId);
+
+  useEffect(() => {
+    setActiveGalleryIndex(0);
+  }, [currentPostId]);
   
   // Get related posts based on category and tags
   const relatedPosts = currentPost 
@@ -65,7 +70,7 @@ const BlogDetailPage = () => {
           alt={currentPost.title}
           className="w-full h-full object-cover opacity-80"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent"></div>
       </div>
 
       {/* Article Content */}
@@ -169,6 +174,45 @@ const BlogDetailPage = () => {
             }}
           />
 
+          {currentPost.galleryImages && currentPost.galleryImages.length > 0 && (
+            <div className="mb-12 space-y-4">
+              <div className="overflow-hidden rounded-2xl shadow-xl border border-gray-100 bg-gray-100">
+                <img
+                  src={currentPost.galleryImages[activeGalleryIndex]}
+                  alt={`${currentPost.title} gallery image ${activeGalleryIndex + 1}`}
+                  className="h-88 md:h-128 w-full object-cover"
+                />
+              </div>
+
+              <div className="flex gap-3 overflow-x-auto pb-1">
+                {currentPost.galleryImages.map((image, index) => {
+                  const isActive = index === activeGalleryIndex;
+
+                  return (
+                    <button
+                      key={`${image}-${index}`}
+                      type="button"
+                      onClick={() => setActiveGalleryIndex(index)}
+                      className={`relative shrink-0 overflow-hidden rounded-xl border-2 transition-all duration-300 ${
+                        isActive
+                          ? 'border-[#2596be] shadow-lg scale-105'
+                          : 'border-transparent opacity-70 hover:opacity-100 hover:scale-105'
+                      }`}
+                      aria-label={`View gallery image ${index + 1}`}
+                    >
+                      <img
+                        src={image}
+                        alt={`${currentPost.title} thumbnail ${index + 1}`}
+                        className="h-24 w-36 object-cover"
+                      />
+                      <div className={`absolute inset-0 transition-colors ${isActive ? 'bg-[#2596be]/10' : 'bg-black/0'}`} />
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
           {/* Tags */}
           <div className="pt-8 border-t border-gray-200">
             <div className="flex items-center gap-2 flex-wrap">
@@ -202,7 +246,7 @@ const BlogDetailPage = () => {
                       alt={post.title}
                       className="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent"></div>
                   </div>
                   <div className="p-6">
                     <span className="bg-blue-100 text-yellow-800 px-2 py-1 rounded text-xs font-semibold">
