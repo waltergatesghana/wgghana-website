@@ -1,6 +1,7 @@
 "use client";
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
+import Image from 'next/image';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -13,6 +14,7 @@ const Navbar = () => {
     { name: "Our Solutions", href: "/solutions" },
     { name: 'Blog', href: '/blog' },
     { name: 'WG Tech Hub', href: '/wgtechhub' },
+    { name: 'Career', href: 'https://wgoms.net/' },
     // { name: 'Contact', href: '/contact' },
   ];
 
@@ -40,11 +42,13 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
                    {/* Logo */}
-          <div className="flex-shrink-0">
+          <div className="shrink-0">
             <a href="/home" className="flex items-center space-x-3">
-              <img 
-                src="/logo.png" 
+              <Image
+                src="/logo.png"
                 alt="Waltergates Limited" 
+                width={48}
+                height={48}
                 className="h-12 w-auto"
               />
               <div>
