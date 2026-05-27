@@ -152,10 +152,10 @@ export const solutionsSections = [
       },
       {
         id: 6,
-        name: "ISEP",
+        name: "The Informal Sector Empowerment Platform (ISEP)",
         description: "Innovative system for registration and management of informal sector associations with integrated cooperative services.",
         category: "Enterprise Management",
-        longDescription: "The Informal Sector Database Management System (ISDBMS) is an innovative software solution designed to streamline the registration and management of members within informal sector associations. This system not only provides a unified database but also integrates cooperative services that ensure members can access welfare benefits such as pensions, insurance, loans, and business support services. Each registered member receives an RFID smart ID card linked to their cooperative account, enabling seamless contributions, transactions, and access to financial inclusion opportunities.",
+        longDescription: "The Informal Sector Empowerment Platform (ISEP) is an innovative software solution designed to streamline the registration and management of members within informal sector associations. This platform not only provides a unified database but also integrates cooperative services that ensure members can access welfare benefits such as pensions, insurance, loans, and business support services. Each registered member receives an RFID smart ID card linked to their cooperative account, enabling seamless contributions, transactions, and access to financial inclusion opportunities.",
         link: "https://isdbms.com/",
         tryLink: "https://isdbms.com/",
         image: "/isdbms.png",
