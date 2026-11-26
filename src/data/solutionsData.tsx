@@ -48,8 +48,8 @@ export const solutionsSections = [
         description: "Seamless global payment integration for businesses with payment cards, USSD, mobile money, and instant settlements.",
         category: "Payment Gateway",
         longDescription: "Falcon Connect is a flagship innovation enabling individuals, SMEs, and enterprises to accept payments from anywhere in the world. Whether through cards (local, regional, or international), USSD Short Codes, mobile money, or other digital payment channels, we simplify the way you receive funds. Experience speed, reliability, and convenience, all through one unified platform designed to scale with your business. Our mission is to bridge the gap between businesses and customers through secure, instant, and accessible digital payment systems.",
-        link: "https://wgsms.vercel.app/",
-        tryLink: "https://wgsms.vercel.app/",
+        link: "https://falconpayglobal.com/",
+        tryLink: "https://falconpayglobal.com/",
         image: "/falconconnect.png",
         features: [
           "Payment Integration for Cards, Mobile Money, and Wallets",
@@ -156,8 +156,8 @@ export const solutionsSections = [
         description: "Innovative system for registration and management of informal sector associations with integrated cooperative services.",
         category: "Enterprise Management",
         longDescription: "The Informal Sector Empowerment Platform (ISEP) is an innovative software solution designed to streamline the registration and management of members within informal sector associations. This platform not only provides a unified database but also integrates cooperative services that ensure members can access welfare benefits such as pensions, insurance, loans, and business support services. Each registered member receives an RFID smart ID card linked to their cooperative account, enabling seamless contributions, transactions, and access to financial inclusion opportunities.",
-        link: "https://isdbms.com/",
-        tryLink: "https://isdbms.com/",
+        link: "https://isepafrica.com/",
+        tryLink: "https://isepafrica.com/",
         image: "/isdbms.png",
         features: [
           "Centralized Member Data Management",
