@@ -58,20 +58,6 @@ export const teamSections: TeamSection[] = [
         twitter: "https://twitter.com/eunaseshun",
         email: "eunas.eshun@company.com",
       },
-      {
-        name: "MR. SIDNEY ASHONG",
-        role: "Head of Business Operations",
-        image: "/sydney.png",
-        description: "Business Operations Consultant with over 10 years of cross-industry experience in operations, supply chain, technical sales, and business development. Skilled in supporting startups, growth-stage, and turnaround businesses by implementing systems that improve efficiency, control, and long-term performance. Known for a hands-on approach to stabilizing operations, optimizing processes, and aligning execution with strategic goals.",
-        linkedin: "https://www.linkedin.com/in/sidneyashong/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BJljJuKJmSNiCvqJFk%2FA3yA%3D%3D",
-      },
-      {
-        name: "MR. ISAAC BOAKYE-MANU",
-        role: "Head of I.T",
-        image: "/isaac.png",
-        description: "Software engineer passionate about building impactful digital solutions and leading technology-driven change. With experience in full-stack development and a strong foundation in IT, he is focused on bridging technical execution with strategic leadership. Through his work and community initiatives, he is committed to driving innovation and empowering digital transformation in Ghana.",
-        linkedin: "https://www.linkedin.com/in/i-bm/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BwC3vj7dDSz6BQFynb7uOGg%3D%3D",
-      },
     ],
   },
 
